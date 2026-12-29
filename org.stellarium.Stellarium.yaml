@@ -179,8 +179,8 @@ modules:
       - mv $FLATPAK_DEST/share/mime/packages/{stellarium,org.stellarium.Stellarium}.xml
     sources:
       - type: archive
-        url: https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3.tar.gz
-        sha256: dc153809be4450e0da20099e68ec95d1b6e22f19b33cb0019588475e0d080585
+        url: https://github.com/Stellarium/stellarium/releases/download/v26.4/stellarium-26.4.tar.gz
+        sha256: dd0c83b01c2898508d681ec888a165e4891a863c2eff1df7bf7c8a6627b992c9
         x-checker-data:
           type: anitya
           project-id: 4891
